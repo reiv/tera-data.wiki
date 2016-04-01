@@ -1,0 +1,19 @@
+### `sNpcguildList`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `count`  | `factions` |       
+ `offset` | `factions` |       
+ `uint64` | `cid`      |       
+ `array`  | `factions` |       
+
+### `sNpcguildList.factions`
+
+ Type    | Name         | Notes                                                                                               
+---------|--------------|-----------------------------------------------------------------------------------------------------
+ `int32` | `region`     |                                                                                                     
+ `int32` | `faction`    |                                                                                                     
+ `int32` | `rank`       | enum { suspicious = 0, apprehensive = 3, wavering, neutral, favorable, friendly, trusted, revered } 
+ `int32` | `reputation` |                                                                                                     
+ `int32` | `credits`    |                                                                                                     
+

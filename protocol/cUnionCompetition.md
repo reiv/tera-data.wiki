@@ -1,0 +1,5 @@
+### `cUnionCompetition`
+
+ Type | Name | Notes 
+------|------|-------
+

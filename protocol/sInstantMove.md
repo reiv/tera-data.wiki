@@ -1,0 +1,10 @@
+### `sInstantMove`
+
+ Type     | Name | Notes 
+----------|------|-------
+ `uint64` | `id` |       
+ `float`  | `x`  |       
+ `float`  | `y`  |       
+ `float`  | `z`  |       
+ `int16`  | `w`  |       
+

@@ -1,0 +1,5 @@
+### `cDungeonCoolTimeList`
+
+ Type | Name | Notes 
+------|------|-------
+

@@ -1,0 +1,15 @@
+### `sWhisper`
+
+ Type     | Name        | Notes 
+----------|-------------|-------
+ `offset` | `author`    |       
+ `offset` | `recipient` |       
+ `offset` | `message`   |       
+ `uint64` | `player`    |       
+ `byte`   | `unk1`      |       
+ `byte`   | `gm`        |       
+ `byte`   | `unk2`      |       
+ `string` | `author`    |       
+ `string` | `recipient` |       
+ `string` | `message`   |       
+

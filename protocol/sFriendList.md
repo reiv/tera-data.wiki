@@ -1,0 +1,34 @@
+### `sFriendList`
+
+ Type     | Name           | Notes 
+----------|----------------|-------
+ `count`  | `friends`      |       
+ `offset` | `friends`      |       
+ `offset` | `personalNote` |       
+ `string` | `personalNote` |       
+ `array`  | `friends`      |       
+
+### `sFriendList.friends`
+
+ Type     | Name         | Notes 
+----------|--------------|-------
+ `offset` | `name`       |       
+ `offset` | `myNote`     |       
+ `offset` | `theirNote`  |       
+ `uint32` | `id`         |       
+ `int32`  | `group`      |       
+ `int32`  | `level`      |       
+ `int32`  | `race`       |       
+ `int32`  | `class`      |       
+ `int32`  | `gender`     |       
+ `uint32` | `location1`  |       
+ `uint32` | `location2`  |       
+ `uint32` | `location3`  |       
+ `byte`   | `unk1`       |       
+ `int64`  | `lastOnline` |       
+ `int32`  | `unk2`       |       
+ `int32`  | `bonds`      |       
+ `string` | `name`       |       
+ `string` | `myNote`     |       
+ `string` | `theirNote`  |       
+

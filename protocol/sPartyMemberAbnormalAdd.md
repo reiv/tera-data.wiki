@@ -1,0 +1,10 @@
+### `sPartyMemberAbnormalAdd`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `uint64` | `target`   |       
+ `uint32` | `id`       |       
+ `int32`  | `duration` |       
+ `byte`   | `unk`      |       
+ `int32`  | `stacks`   |       
+

@@ -1,0 +1,9 @@
+### `sLoginAccountInfo`
+
+ Type     | Name         | Notes 
+----------|--------------|-------
+ `offset` | `serverName` |       
+ `int32`  | `unk1`       |       
+ `int32`  | `unk2`       |       
+ `string` | `serverName` |       
+

@@ -1,0 +1,9 @@
+### `sPartyMemberChangeStamina`
+
+ Type    | Name        | Notes 
+---------|-------------|-------
+ `int64` | `target`    |       
+ `int32` | `currentRe` |       
+ `int32` | `maxRe`     |       
+ `int32` | `unk`       |       
+

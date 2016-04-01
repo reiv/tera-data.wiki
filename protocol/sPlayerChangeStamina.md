@@ -1,0 +1,10 @@
+### `sPlayerChangeStamina`
+
+ Type    | Name        | Notes 
+---------|-------------|-------
+ `int32` | `currentRe` |       
+ `int32` | `maxRe`     |       
+ `int32` | `unk1`      |       
+ `int32` | `unk2`      |       
+ `int32` | `unk3`      |       
+

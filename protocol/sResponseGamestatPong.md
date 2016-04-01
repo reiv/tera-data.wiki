@@ -1,0 +1,5 @@
+### `sResponseGamestatPong`
+
+ Type | Name | Notes 
+------|------|-------
+

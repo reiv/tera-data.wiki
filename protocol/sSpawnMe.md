@@ -1,0 +1,12 @@
+### `sSpawnMe`
+
+ Type     | Name     | Notes 
+----------|----------|-------
+ `uint64` | `target` |       
+ `float`  | `x`      |       
+ `float`  | `y`      |       
+ `float`  | `z`      |       
+ `int16`  | `w`      |       
+ `byte`   | `alive`  |       
+ `byte`   | `unk`    |       
+

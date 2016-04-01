@@ -1,0 +1,41 @@
+### `sEachSkillResult`
+
+ Type     | Name        | Notes      
+----------|-------------|------------
+ `count`  | `unk6`      |            
+ `offset` | `unk6`      |            
+ `uint64` | `source`    |            
+ `uint64` | `target`    |            
+ `uint32` | `model`     |            
+ `uint32` | `skill`     |            
+ `uint32` | `stage`     |            
+ `int32`  | `unk1`      |            
+ `uint32` | `id`        |            
+ `int32`  | `time`      |            
+ `uint32` | `damage`    |            
+ `uint16` | `type`      |            
+ `uint16` | `type2`     |            
+ `uint16` | `crit`      |            
+ `byte`   | `knockdown` |            
+ `byte`   | `unk2`      | 0..5?      
+ `byte`   | `unk7`      | bool       
+ `byte`   | `unk8`      | bool       
+ `byte`   | `unk9`      | bool       
+ `float`  | `x`         |            
+ `float`  | `y`         |            
+ `float`  | `z`         |            
+ `int16`  | `w`         |            
+ `int32`  | `skill2`    | usually 0? 
+ `int32`  | `unk4`      | always 0?  
+ `int32`  | `attackid`  |            
+ `array`  | `unk6`      |            
+
+### `sEachSkillResult.unk6`
+
+ Type    | Name   | Notes 
+---------|--------|-------
+ `int32` | `unk1` |       
+ `float` | `unk2` |       
+ `float` | `unk3` |       
+ `float` | `unk4` |       
+

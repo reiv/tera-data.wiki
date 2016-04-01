@@ -1,0 +1,8 @@
+### `cDialogEvent`
+
+ Type    | Name   | Notes 
+---------|--------|-------
+ `int32` | `unk1` |       
+ `int32` | `unk2` |       
+ `int32` | `unk3` |       
+

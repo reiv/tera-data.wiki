@@ -1,0 +1,8 @@
+### `sNpcOccupierInfo`
+
+ Type     | Name  | Notes           
+----------|-------|-----------------
+ `uint64` | `npc` |                 
+ `uint64` | `pid` | engaging player 
+ `uint64` | `cid` | current player  
+

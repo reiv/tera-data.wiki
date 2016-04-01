@@ -1,0 +1,13 @@
+### `sSpawnCollection`
+
+ Type     | Name     | Notes 
+----------|----------|-------
+ `uint64` | `uid`    |       
+ `int32`  | `item`   |       
+ `int32`  | `amount` | ?     
+ `float`  | `x`      |       
+ `float`  | `y`      |       
+ `float`  | `z`      |       
+ `int32`  | `unk1`   |       
+ `int32`  | `unk2`   |       
+

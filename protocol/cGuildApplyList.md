@@ -1,0 +1,5 @@
+### `cGuildApplyList`
+
+ Type | Name | Notes 
+------|------|-------
+

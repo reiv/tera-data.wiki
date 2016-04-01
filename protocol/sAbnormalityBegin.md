@@ -1,0 +1,11 @@
+### `sAbnormalityBegin`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `uint64` | `target`   |       
+ `uint64` | `source`   |       
+ `uint32` | `id`       |       
+ `int32`  | `duration` |       
+ `int32`  | `unk`      |       
+ `int32`  | `stacks`   |       
+

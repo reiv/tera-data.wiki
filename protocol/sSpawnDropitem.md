@@ -1,0 +1,24 @@
+### `sSpawnDropitem`
+
+ Type     | Name     | Notes 
+----------|----------|-------
+ `count`  | `owners` |       
+ `offset` | `owners` |       
+ `uint64` | `id`     |       
+ `float`  | `x`      |       
+ `float`  | `y`      |       
+ `float`  | `z`      |       
+ `uint32` | `item`   |       
+ `uint32` | `amount` |       
+ `int32`  | `expiry` |       
+ `int32`  | `unk1`   |       
+ `int16`  | `unk2`   |       
+ `uint64` | `mob`    |       
+ `array`  | `owners` |       
+
+### `sSpawnDropitem.owners`
+
+ Type     | Name | Notes 
+----------|------|-------
+ `uint32` | `id` |       
+

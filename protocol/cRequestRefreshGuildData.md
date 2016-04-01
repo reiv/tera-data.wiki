@@ -1,0 +1,5 @@
+### `cRequestRefreshGuildData`
+
+ Type | Name | Notes 
+------|------|-------
+

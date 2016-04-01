@@ -1,0 +1,9 @@
+### `sGachaStart`
+
+ Type    | Name                   | Notes 
+---------|------------------------|-------
+ `int32` | `id`                   |       
+ `int32` | `gachaItem`            |       
+ `int32` | `guaranteedItem`       |       
+ `int32` | `guaranteedItemAmount` |       
+

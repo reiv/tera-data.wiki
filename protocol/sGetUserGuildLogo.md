@@ -1,0 +1,10 @@
+### `sGetUserGuildLogo`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `offset` | `logo`     |       
+ `count`  | `logo`     |       
+ `int32`  | `playerId` |       
+ `int32`  | `guildId`  |       
+ `bytes`  | `logo`     |       
+

@@ -1,0 +1,5 @@
+### `cUpdateFriendInfo`
+
+ Type | Name | Notes 
+------|------|-------
+

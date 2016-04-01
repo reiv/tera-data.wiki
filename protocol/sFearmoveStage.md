@@ -1,0 +1,16 @@
+### `sFearmoveStage`
+
+ Type     | Name     | Notes 
+----------|----------|-------
+ `uint64` | `target` |       
+ `uint32` | `time`   |       
+ `float`  | `x1`     |       
+ `float`  | `y1`     |       
+ `float`  | `z1`     |       
+ `int16`  | `w`      |       
+ `uint16` | `speed`  |       
+ `float`  | `x2`     |       
+ `float`  | `y2`     |       
+ `float`  | `z2`     |       
+ `uint32` | `unk`    |       
+

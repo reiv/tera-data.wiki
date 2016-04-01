@@ -1,0 +1,10 @@
+### `sNpcStatus`
+
+ Type        | Name       | Notes 
+-------------|------------|-------
+ `﻿uint64` | `creature` |       
+ `byte`      | `enraged`  |       
+ `int32`     | `unk1`     |       
+ `uint64`    | `target`   |       
+ `int32`     | `unk2`     |       
+

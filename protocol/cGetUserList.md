@@ -1,0 +1,5 @@
+### `cGetUserList`
+
+ Type | Name | Notes 
+------|------|-------
+

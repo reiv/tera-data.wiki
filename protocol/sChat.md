@@ -1,0 +1,14 @@
+### `sChat`
+
+ Type     | Name         | Notes 
+----------|--------------|-------
+ `offset` | `authorName` |       
+ `offset` | `message`    |       
+ `uint32` | `channel`    |       
+ `uint64` | `authorID`   |       
+ `byte`   | `unk1`       |       
+ `byte`   | `gm`         |       
+ `byte`   | `unk2`       |       
+ `string` | `authorName` |       
+ `string` | `message`    |       
+

@@ -1,0 +1,11 @@
+### `sDespawnNpc`
+
+ Type     | Name     | Notes 
+----------|----------|-------
+ `uint64` | `target` |       
+ `float`  | `x`      |       
+ `float`  | `y`      |       
+ `float`  | `z`      |       
+ `uint32` | `type`   |       
+ `int32`  | `unk`    |       
+

@@ -1,0 +1,38 @@
+### `sTargetInfo`
+
+ Type     | Name         | Notes        
+----------|--------------|--------------
+ `count`  | `abnormals`  |              
+ `offset` | `abnormals`  |              
+ `count`  | `conditions` |              
+ `offset` | `conditions` |              
+ `uint64` | `target`     |              
+ `float`  | `hp`         |              
+ `float`  | `mp`         |              
+ `int32`  | `level`      |              
+ `int32`  | `itemLevel`  |              
+ `float`  | `re`         |              
+ `int32`  | `edgeD`      |              
+ `float`  | `edgeF`      |              
+ `int32`  | `unk1`       | always 8000? 
+ `int32`  | `unk2`       | 3 or 5?      
+ `array`  | `abnormals`  |              
+ `array`  | `conditions` |              
+
+### `sTargetInfo.conditions`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `uint32` | `id`       |       
+ `int32`  | `duration` |       
+ `byte`   | `status`   |       
+
+### `sTargetInfo.abnormals`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `uint32` | `id`       |       
+ `int32`  | `duration` |       
+ `int32`  | `unk`      |       
+ `int32`  | `stacks`   |       
+

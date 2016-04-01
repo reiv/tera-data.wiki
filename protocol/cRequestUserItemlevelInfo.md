@@ -1,0 +1,5 @@
+### `cRequestUserItemlevelInfo`
+
+ Type | Name | Notes 
+------|------|-------
+

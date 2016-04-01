@@ -1,0 +1,13 @@
+### `sShowHp`
+
+ Type     | Name       | Notes 
+----------|------------|-------
+ `uint64` | `target`   |       
+ `float`  | `curHp`    |       
+ `float`  | `maxHp`    |       
+ `byte`   | `enemy`    |       
+ `int32`  | `edgeD`    |       
+ `float`  | `edgeF`    |       
+ `int32`  | `duration` |       
+ `int32`  | `unk`      |       
+

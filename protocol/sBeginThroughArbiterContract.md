@@ -1,0 +1,13 @@
+### `sBeginThroughArbiterContract`
+
+ Type     | Name        | Notes 
+----------|-------------|-------
+ `offset` | `sender`    |       
+ `offset` | `recipient` |       
+ `uint16` | `unk1`      |       
+ `uint32` | `type`      |       
+ `uint64` | `id`        |       
+ `string` | `sender`    |       
+ `string` | `recipient` |       
+ `uint16` | `unk2`      |       
+
